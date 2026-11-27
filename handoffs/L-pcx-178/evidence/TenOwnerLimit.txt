@@ -1,0 +1,4 @@
+PEqualNP.Outside.Astra178.MultiCutTree.PinLedger.ten_parity_eleven_weak_owners
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Astra178.MultiCutTree.PinLedger.ten_parity_eleven_exact_cover
+  [propext, Classical.choice, Quot.sound]

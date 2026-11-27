@@ -1,0 +1,4 @@
+PEqualNP.Outside.Astra178.Missing.at_most_ten_parities
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Astra178.Missing.ten_parity_inventory
+  [propext, Classical.choice, Quot.sound]

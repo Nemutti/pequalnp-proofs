@@ -1,0 +1,11 @@
+3 initial {}
+total 3 0 {}
+4 initial {'UNSAT': 6}
+total 4 6 {'UNSAT': 6}
+5 initial {'UNSAT': 208}
+total 5 208 {'UNSAT': 208}
+6 initial {'UNSAT': 4250}
+total 6 4250 {'UNSAT': 4250}
+7 initial {'UNSAT': 73688, 'UNKNOWN': 1719}
+7 300000 {'UNSAT': 75407}
+total 7 75407 {'UNSAT': 75407}

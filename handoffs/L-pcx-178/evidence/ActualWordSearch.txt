@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.Missing.MinorPlanes.fourth_case_scans
+  [propext, Classical.choice, Quot.sound]

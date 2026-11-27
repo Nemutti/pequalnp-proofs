@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.Missing.ThreeByTwo.program_cut
+  [propext, Classical.choice, Quot.sound]

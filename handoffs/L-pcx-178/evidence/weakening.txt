@@ -1,0 +1,8 @@
+PEqualNP.Outside.Ordinary11Orbit.twenty_of_profiles
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Ordinary11Orbit.rejects_eleven_profiles
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Astra178.Missing.at_most_two_length_105
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Astra178.exactly_two_weakenings_107
+  [propext, Classical.choice, Quot.sound]

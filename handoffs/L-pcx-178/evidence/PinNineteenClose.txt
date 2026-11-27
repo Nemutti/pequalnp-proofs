@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.MultiCutTree.PinLedger.three_pins_force_twenty
+  [propext, Classical.choice, Quot.sound]

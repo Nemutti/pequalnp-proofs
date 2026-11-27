@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.MultiCutTree.SecondSlots.no_three_six
+  [propext, Classical.choice, Quot.sound]

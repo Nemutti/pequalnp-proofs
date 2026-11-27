@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.Missing.intermediate_parity_inventory
+  [propext, Classical.choice, Quot.sound]

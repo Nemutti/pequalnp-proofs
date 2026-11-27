@@ -1,0 +1,2 @@
+PEqualNP.Outside.Astra178.Missing.MinorPlanes.canonical_tree_block
+  [propext, Classical.choice, Quot.sound]

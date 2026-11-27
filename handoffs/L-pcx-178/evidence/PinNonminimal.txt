@@ -1,0 +1,4 @@
+PEqualNP.Outside.Astra178.MultiCutTree.PinLedger.three_actual_owners
+  [propext, Classical.choice, Quot.sound]
+PEqualNP.Outside.Astra178.MultiCutTree.PinLedger.exclude_two_five_three
+  [propext, Classical.choice, Quot.sound]
